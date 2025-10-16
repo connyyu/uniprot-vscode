@@ -37,3 +37,7 @@ This Visual Studio Code extension provides language support for reading and edit
 - `.new`
 - `.log`
 
+## Author
+
+- **Conny Yu** – [GitHub Profile](https://github.com/connyyu)  
+  _October 2025_
