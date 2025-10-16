@@ -1,4 +1,4 @@
-# Visual Studio Code extension for UniProt entries (flatfiles)
+# Visual Studio Code extension for UniProt entries (flatfiles).
 
 This Visual Studio Code extension provides language support for reading and editing UniProt flatfiles. It includes syntax highlighting, hover information, and clickable links for PubMed IDs, UniProtKB entries, and PDB identifiers.
 
